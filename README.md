@@ -1,6 +1,6 @@
 # USB Blaster Driver for Parallels
 
-Confirmed working on M1 Pro Max and M4 Pro, so far.
+Confirmed working on M1 Pro Max and M4 Pro, so far, using altera quartus prime
 
 ## Installation
 
